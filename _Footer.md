@@ -1,1 +1,0 @@
-Jag har nu bestämt mig för att göra en shop och har börjat att skapa den.
