@@ -1,1 +1,3 @@
 Dag 1. Jag har funderat över vad jag ska göra och börjar att få några idéer.
+Dag 2. Jag har bestämt mig för att göra en webshop där man kan se olika kläder och sedan beställa. Jag har börjat att koda och har fixat strukturen för all kod.
+Dag 3. Jag har gjort ett ER-diagram som tydligt visar alla kardinaliteterna mellan entiteterna och jag har även fixat min databas.
